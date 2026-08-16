@@ -1,3 +1,13 @@
+> ## 🪟 Windows build
+>
+> This repository is a fork of **[ZerBea/hcxtools](https://github.com/ZerBea/hcxtools)** that adds a **native Windows x64 build** of the core offline tools — produced automatically by GitHub Actions (MSYS2 / mingw-w64), with the required DLLs bundled.
+>
+> **▶ Download prebuilt binaries: [Releases »](../../releases/latest)** &nbsp;·&nbsp; build & port details: **[README-WINDOWS.md](README-WINDOWS.md)**
+>
+> Included: `hcxpcapngtool` · `hcxpmktool` · `hcxpsktool` · `hcxwltool` · `hcxeiutool` · `hcxhash2cap`. Upstream lists Windows as unsupported; this is a community/optional build for **authorized security auditing and educational use only**.
+
+---
+
 hcxtools
 =========
 
